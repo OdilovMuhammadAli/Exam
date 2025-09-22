@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cars</title>
+    <!-- font -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#"
+          ><img src="./images//chevralet.png" class="logo" alt="car-logo"
+        /></a>
+        <div class="menu">
+          <a href="#">HOME</a>
+          <a href="#">ABOUT</a>
+          <a href="#">FEATURES</a>
+          <a href="#">VARIATIONS</a>
+          <a href="#">SPECIALS</a>
+          <a href="#">CONTACT</a>
+        </div>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <button
+            id="btn"
+            class="ml-4 px-7 py-5 bg-back text-white text-sm transition"
+          >
+            🏦 <br />Mode-day
+          </button>
+        </div>
+      </nav>
+    </header>
+    <div class="hero"></div>
+    <div id="container" class="grid grid-cols-3 shadow-md"></div>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">Our Services</a></li>
+              <li><a href="#">More Cars</a></li>
+              <li><a href="#">Fabric</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Get Help</h4>
+            <ul>
+              <li><a href="#">Pochinka</a></li>
+              <li><a href="#">Our Company</a></li>
+              <li><a href="#">Kassa</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="#">Glass</a></li>
+              <li><a href="#">Contacts</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Follow us</h4>
+            <div class="social-links">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitch"></i></a>
+              <a href="#"><i class="fa-brands fa-the-red-yeti"></i></a>
+              <a href="#"><i class="fa-brands fa-steam-symbol"></i></a>
+              <a href="#"><i class="fa-brands fa-discord"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div
+      id="modal"
+      class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 hidden"
+    >
+      <div
+        class="bg-white dark:bg-gray-800 rounded-lg shadow-lg w-[90%] max-w-md p-6 relative"
+      >
+        <button
+          id="modal-close"
+          class="absolute top-2 right-2 text-gray-500 hover:text-red-500 text-xl"
+        >
+          &times;
+        </button>
+        <h2
+          id="modal-title"
+          class="text-xl font-bold mb-4 text-gray-900 dark:text-white"
+        >
+          Car Details
+        </h2>
+        <div
+          id="modal-content"
+          class="text-gray-700 dark:text-gray-300 space-y-2"
+        ></div>
+      </div>
+    </div>
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>
